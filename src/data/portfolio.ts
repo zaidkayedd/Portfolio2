@@ -271,7 +271,7 @@ export const portfolioData = {
 
   // Footer
   footer: {
-    copyright: `© ${new Date().getFullYear()} Alex Chen. All rights reserved.`,
-    builtWith: "Built with Next.js, TypeScript, and Tailwind CSS",
+    copyright: `© ${new Date().getFullYear()}  All rights reserved.`,
+    builtWith: "Developed by Artl Studio, LLC",
   },
 };
